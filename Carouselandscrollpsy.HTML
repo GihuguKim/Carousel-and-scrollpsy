@@ -1,0 +1,99 @@
+<!Doctype html>
+<html>
+    <head>
+        <title>Bootstrap Examples</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+        </script>
+        </head>
+        <style>
+            boddy {
+                position: relative;
+            }
+        
+            p {
+                font-size: 18px;
+            }
+        
+            #section1,
+            #section2,
+            #section3 {
+                height: 500px;
+                padding: 20px;
+                background-color: #f8f9fa;
+                border: 1px solid #dee2e6;
+            }
+        </style>
+        </head>
+        
+        <body data-spy="scroll" data-target="#navbar-example" data-offset="0">
+            <nav class="navbar navbar-default">
+                <div class="container-fluid">
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-example">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                        <a class="navbar-brand" href="#">Scrollspy Example</a>
+                    </div>
+                    <div class="collapse navbar-collapse" id="navbar-example" id="myNavbar">
+                        <ul class="nav navbar-nav">
+                            <li class="active"><a href="#section1">Section 1</a></li>
+                            <li><a href="#section2">Section 2</a></li>
+                            <li><a href="#section3">Section 3</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        
+            <div id="section1" class="container-fluid">
+                <h1>Section 1</h1>
+                <p>Content for section 1.</p>
+            </div>
+            <div id="section2" class="container-fluid">
+                <h1>Section 2</h1>
+                <p>Content for section 2.</p>
+            </div>
+            <div id="section3" class="container-fluid">
+                <h1>Section 3</h1>
+                <p>Content for section 3.</p>
+            </div>
+        </body>
+        <body>
+            <div class="container">
+                <h2>Carousel Examples</h2>
+                <div id="myCarousel" class="carousel slide" data-ride="carousel">
+                    <!-- Indicators -->
+                    <ol class="carousel-indicators">
+                        <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+                        <li data-target="#myCarousel" data-slide-to="1"></li>
+                        <li data-target="#myCarousel" data-slide-to="2"></li>
+                    </ol>
+                    <!--wrapped for slides-->
+                    <div class="carousel-inner">
+                    <div class="item active">
+                        <img src="Dog.webp" alt="Image1">
+                        </div>
+                        <div class="item">
+                            <img src="Dress.jpeg" alt="Image2">
+                        </div>
+                        <div class="item">
+                            <img src="Penguins.jpeg" alt="Penguin">
+                        </div>
+                        </div>
+                        <!--left and rigth controls-->
+                        <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+                            <span class="glyphicon glyphicon-chevron-left"></span>
+                        </a>
+                        <!--right and rigth controls-->
+                        <a class="right carousel-control" href="#myCarousel" data-slide="next">
+                            <span class="glyphicon glyphicon-chevron-right"></span>
+                        </a>
+                    </div>
+                    </div>
+                    </body>
+</html>
